@@ -21,7 +21,7 @@ const CONFIG = {
   players: [
     "Guido", "Giada", "Marta", "Fabio", "Federica",
     "Sofia", "Gaia", "Chiara", "Bruno", "Nicholas",
-    "Elia", "Alessia"
+    "Elia", "Alessia", "Giovanni"
   ],
   maxPlayers: 30,
 };
