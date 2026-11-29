@@ -78,10 +78,19 @@
         <span class="st-sub">EDIZIONE</span>
       </div>
       <h1 class="title">
-        <span class="title-xmas">Serata Giochi Natalizia</span>
-        <span class="title-year">2026</span>
+        <span class="title-xmas">Serata Giochi</span>
+        <span class="title-year">Natale 2026</span>
       </h1>
       <!--<p class="tag">27 dicembre · la notte più ludica dell'anno</p>-->
+    </div>
+
+    <!-- Players social-proof banner -->
+    <div class="joined-widget" id="joinedWidget" role="group">
+      <div class="joined-avatars" id="joinedAvatars" aria-hidden="true"></div>
+      <p class="joined-message">
+        <strong id="joinedCount">0</strong>
+        <span id="joinedCopy">giocatori hanno gia'confermato. E tu, cosa aspetti?</span>
+      </p>
     </div>
 
     <!-- festive scene: tree · snowman · dice · present -->
@@ -135,102 +144,74 @@
       </g>
     </svg>
 
-    <p class="summary reveal">
-      E anche quest'anno, si replica! Il <strong>27 dicembre</strong>, ore <strong>18:00</strong>, ci sara' da divertirsi con salti, corsette,
-      momenti esilaranti, e qualche momento imbarazzante di troppo! Abbiamo una slitta vuota pronta a partire!<br>
-      Conferma <strong>entro il 6 dicembre</strong> la tua presenza, e'preparati a conquistare la vetta della classifica fino all'ultimo squat!
-    </p>
+    <!-- Event invitation: illustrated Christmas game-night ticket -->
+    <section class="event-intro reveal" aria-labelledby="eventIntroTitle">
+      <article class="event-pass">
+        <!--<div class="event-pass__top">
+          <span class="event-pass__eyebrow"><span aria-hidden="true">✦</span> IL GRANDE RITORNO</span>
+          <span class="event-pass__edition">PASS N. 03</span>
+        </div>-->
+
+        <div class="event-pass__main">
+          <div class="event-date-card" aria-label="27 dicembre 2026">
+            <span class="event-date-card__day">27</span>
+            <span class="event-date-card__month">DICEMBRE</span>
+            <span class="event-date-card__year">2026</span>
+            <span class="event-date-card__star" aria-hidden="true">✦</span>
+          </div>
+
+          <div class="event-copy">
+            <p class="event-copy__kicker">LA SERATA PIU' INASPETTATA DEL NATALE!</p>
+            <h2 id="eventIntroTitle">I giochi <em>matti</em> sono <em>tornati!</em></h2>
+            <div class="event-meta" aria-label="Orario e location della serata">
+              <div class="event-time">
+                <span class="event-time__icon" aria-hidden="true">◷</span>
+                <strong>ORE 18:00</strong>
+              </div>
+              <a class="event-location-tag" id="eventLocationTag" href="#" aria-label="Scopri la location della serata" title="Scopri la location della serata">
+                <span aria-hidden="true">📍</span>
+                <strong>LOCATION</strong>
+                <span class="event-location-tag__arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+            <p>Salti, prove d'equilibrio, sfide improbabili e risate <u>assicurate</u>. Preparati a conquistare la vetta della classifica, fino all'ultimo <strong>squat</strong> 💪</p>
+          </div>
+        </div>
+
+        <div class="event-pass__perforation" aria-hidden="true"><span></span></div>
+
+        <!--<div class="event-vibes" aria-label="Cosa ti aspetta">
+          <div class="event-vibe">
+            <span class="event-vibe__icon" aria-hidden="true">🏃</span>
+            <span>SFIDE</span>
+          </div>
+          <div class="event-vibe">
+            <span class="event-vibe__icon" aria-hidden="true">🎲</span>
+            <span>GIOCHI</span>
+          </div>
+          <div class="event-vibe">
+            <span class="event-vibe__icon" aria-hidden="true">😂</span>
+            <span>RISATE</span>
+          </div>
+        </div>-->
+
+        <div class="event-pass__footer">
+          <div class="event-deadline">
+            <!--<span class="event-deadline__eyebrow">ULTIMA CHIAMATA PER SALIRE SULLA SLITTA</span>-->
+            <strong>Conferma la tua partecipazione entro il <b>6 dicembre</b></strong>
+            <!--<p>Preparati a conquistare la vetta della classifica, fino all'ultimo squat. 💪</p>-->
+          </div>
+          <div class="event-deadline-stamp" id="eventDeadlineStamp" aria-label="Countdown alla scadenza">
+            <span class="event-deadline-stamp__label" id="deadlineStampLabel">MANCANO</span>
+            <strong id="deadlineStampCount">--</strong>
+            <span class="event-deadline-stamp__unit" id="deadlineStampUnit">GIORNI</span>
+          </div>
+        </div>
+      </article>
+    </section>
   </header>
 
   <main>
-
-    <!-- ═══════════ COUNTDOWN ═══════════ -->
-    <section class="countdowns reveal" aria-labelledby="cdTitle">
-      <h2 class="sec-title" id="cdTitle">Conto alla rovescia</h2>
-      <div class="cd-grid">
-        <article class="cd-card cd-card--red" style="--tilt:-1.8deg">
-          <div class="cd-inner">
-            <p class="cd-head"><span class="cd-ico" aria-hidden="true"></span>Giorni restanti per dare conferma</p>
-            <p class="cd-num" id="daysConfirm">--</p>
-            <p class="cd-unit" id="unitConfirm">giorni</p>
-            <p class="cd-date">entro il 6 Dicembre</p>
-            <p class="cd-state" id="stateConfirm"></p>
-          </div>
-        </article>
-        <article class="cd-card cd-card--green" style="--tilt:1.8deg">
-          <div class="cd-inner">
-            <p class="cd-head"><span class="cd-ico" aria-hidden="true"></span>Giorni restanti per la serata</p>
-            <p class="cd-num" id="daysGame">--</p>
-            <p class="cd-unit" id="unitGame">giorni</p>
-            <p class="cd-date">27 Dicembre</p>
-            <p class="cd-state" id="stateGame"></p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ═══════════ LOCATION ═══════════ -->
-    <section class="panel location reveal" aria-labelledby="locationTitle">
-      <a id="locationCard" class="location-card" href="#" target="_blank" rel="noopener">
-        <!--<div class="location-pin" aria-hidden="true">📍</div>-->
-        <div class="location-content">
-          <h2 class="sec-title" id="locationTitle">Location della Serata</h2>
-          <p class="location-address" id="locationAddress"></p>
-          <p class="location-cta" id="locationCta">
-            <span class="location-arrow" aria-hidden="true">🧭</span>
-            <span id="locationCtaText">Indirizzo comunicato due settimane prima della serata.</span>
-          </p>
-        </div>
-      </a>
-    </section>
-
-    <!-- ═══════════ CONFIRMED PLAYERS ═══════════ -->
-    <section class="panel players reveal" aria-labelledby="playersTitle">
-      <svg class="snowman-deco" viewBox="0 0 60 78" aria-hidden="true">
-        <path d="M15 44 l-10 -6 M45 44 l10 -6" stroke="#7a4a2b" stroke-width="2.4" stroke-linecap="round"/>
-        <circle cx="30" cy="56" r="15" fill="#fff"/>
-        <circle cx="30" cy="33" r="11" fill="#fff"/>
-        <rect x="21" y="39" width="18" height="4.5" rx="2" fill="#e8464e"/>
-        <rect x="33" y="42" width="4.5" height="9" rx="2" fill="#e8464e"/>
-        <circle cx="26.5" cy="31" r="1.3" fill="#1e2430"/>
-        <circle cx="33.5" cy="31" r="1.3" fill="#1e2430"/>
-        <path d="M30 34 l9 1.8 -9 2 z" fill="#ff9d3b"/>
-        <rect x="19" y="21" width="22" height="4" rx="2" fill="#1e2430"/>
-        <rect x="23" y="10" width="14" height="12" rx="2" fill="#1e2430"/>
-        <rect x="23" y="19" width="14" height="2.6" fill="#ffc857"/>
-        <circle cx="30" cy="52" r="1.5" fill="#1e2430"/>
-        <circle cx="30" cy="59" r="1.5" fill="#1e2430"/>
-      </svg>
-
-      <h2 class="sec-title" id="playersTitle">Giocatori confermati</h2>
-      <p class="players-sub">la slitta si sta riempiendo…</p>
-
-      <div class="globe">
-        <svg viewBox="0 0 140 140" aria-hidden="true">
-          <defs>
-            <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#ffc857"/>
-              <stop offset=".5" stop-color="#ff8f87"/>
-              <stop offset="1" stop-color="#4fd58f"/>
-            </linearGradient>
-          </defs>
-          <circle cx="70" cy="70" r="60" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="9"/>
-          <circle cx="70" cy="70" r="48" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="1.5" stroke-dasharray="3 7"/>
-          <circle id="ringFg" cx="70" cy="70" r="60" fill="none" stroke="url(#ringGrad)" stroke-width="9"
-                  stroke-linecap="round" stroke-dasharray="377" stroke-dashoffset="377"
-                  transform="rotate(-90 70 70)"/>
-        </svg>
-        <div class="globe-center">
-          <span class="globe-num" id="plCount">0</span>
-          <!--<span class="globe-cap">su <b id="plMax">–</b> posti</span>-->
-          <span class="globe-cap">giocatori<b id="plMax"></b></span>
-          <span class="globe-cap">confermati</span>
-        </div>
-      </div>
-
-      <ul class="chips" id="chips"></ul>
-      <p class="players-seat" id="plSeat"></p>
-    </section>
 
     <!-- ═══════════ HOW IT WORKS ═══════════ -->
     <section class="panel howto reveal" aria-labelledby="howTitle">
