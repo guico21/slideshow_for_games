@@ -5,7 +5,7 @@
 
 const CONFIG = {
   // ← YOUR WhatsApp number: country code + number, NO "+", NO spaces
-  whatsappNumber: "xxxxxx",
+  whatsappNumber: "447746699443",
 
   // Message pre-filled when the user taps "Confirm my"
   confirmMessage: "Eccomiii!🎄",
